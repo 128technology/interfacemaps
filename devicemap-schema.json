@@ -43,7 +43,7 @@
                 "$ref": "#/$defs/baseInterface"
               },
               {
-                "$ref": "port-config-schema.json"
+                "$ref": "ethernet-schema.json"
               }
             ],
             "properties": {
