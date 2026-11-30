@@ -33,8 +33,11 @@ jobs:
         from referencing.jsonschema import DRAFT7
 
         device_schema = json.loads(Path("devicemap-schema.json").read_text())
+        ethernet_schema = json.loads(Path("ethernet-schema.json").read_text())
         registry = Registry().with_resource(
             "devicemap-schema.json", DRAFT7.create_resource(device_schema)
+        ).with_resource(
+          "ethernet-schema.json", DRAFT7.create_resource(ethernet_schema)
         )
         sku_schema = json.loads(Path("skumap-schema.json").read_text())
         device_maps = json.loads(Path("devicemaps.json").read_text())
